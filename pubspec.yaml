@@ -1,0 +1,44 @@
+name: proyectoui_ux
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- SQL ---
+  sqflite: ^2.4.2
+  sqflite_common_ffi: ^2.0.0
+  path: ^1.9.1
+
+  # --- GOOGLE / FIREBASE (si los sigues usando) ---
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.1.4
+  cloud_firestore: ^5.3.1
+
+  # --- SUPABASE (BORRAR si ya no lo usas) ---
+  supabase_flutter: ^2.10.3
+
+  # --- MAPA ---
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+
+  # --- OTROS ---
+  cupertino_icons: ^1.0.8
+  init: ^1.0.0
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/images/
